@@ -1,0 +1,14 @@
+idea ：IntelliJ IDEA 用于存储项目配置信息、工作区设置等的文件夹 ，如项目编码格式、模块设置等。
+build ：存放项目构建相关的脚本、配置文件或构建输出产物，比如打包后的文件等 。
+config ：存放项目各种配置文件，像数据库连接配置、服务器配置等 。
+node_modules ：在 Node.js 项目中，用来存储项目通过 npm 或 yarn 安装的所有依赖包 。
+public ：放置静态资源文件，如 HTML 文件、图片、字体等，可直接被浏览器访问 。
+src ：用于存放项目的主要源代码，像前端的 Vue 组件、JavaScript 逻辑代码等 。
+static ：存放静态资源，和public有些类似，但存放一些不直接对外暴露，仅在项目内部使用的静态文件 。
+test ：用于存放项目的测试代码，如单元测试、集成测试脚本等 。
+
+
+MusicUser - frontend.iml ：IntelliJ IDEA 项目模块文件，记录模块的相关信息，如依赖、源文件路径等 。
+package.json ：Node.js 项目的核心文件之一，用于描述项目信息，管理项目依赖、脚本命令等 。
+package - lock.json ：与package.json配合使用，精确记录项目安装的依赖包版本信息，确保团队成员安装的依赖版本一致 。
+vue.config.js ：Vue.js 项目的配置文件，用于配置 Vue 项目的构建、开发服务器、代理等相关设置 。
